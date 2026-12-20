@@ -307,12 +307,12 @@
 
       <!-- Foto 1 -->
       <div class="photo-reveal" id="photo1">
-        <img src="file:///C:/Users/risan/Downloads/Gemini_Generated_Image_8ea6cc053db45aa0%20(1).jpeg" alt="Sorpresa 1">
+        <img src="Gemini_Generated_Image_8ea6cc053db45aa0 (1).jpeg" alt="Sorpresa 1">
       </div>
 
       <!-- Foto 2 -->
       <div class="photo-reveal" id="photo2">
-        <img src="file:///C:/Users/risan/Downloads/Gemini_Generated_Image_208eae4103835af4.jpeg" alt="Sorpresa 2">
+        <img src="Gemini_Generated_Image_208eae4103835af4.jpeg" alt="Sorpresa 2">
       </div>
 
       <!-- Caja de regalo roja con moño dorado -->
